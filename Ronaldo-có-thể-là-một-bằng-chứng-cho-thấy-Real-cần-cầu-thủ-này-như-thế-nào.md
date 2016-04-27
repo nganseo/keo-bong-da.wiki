@@ -1,0 +1,17 @@
+[7m](http://u99bet.net/ca-do-bong-da-online-ca-cuoc-the-thao-truc-tuyen/) - Ronaldo nghỉ đá, Real hòa Man City ở bán kết lượt đi
+
+Không có sự phục vụ của CR7 do chấn thương, Real Madrid chỉ giành được tỷ số hòa 0-0 trong trận đấu trên sân Etihad tối 26/4.Trái với mong đợi của giới hâm mộ Real, chấn thương bắp chân phải của Cristiano Ronaldo không bình phục nhanh như dự báo trước trận. Không có sự phục vụ của ngôi sao ghi nhiều bàn nhất từ đầu mùa, sức mạnh hàng công Real giảm đáng kể - nhất là trong hiệp một. Sau giờ nghỉ, đội khách chơi hay hơn nhưng thiếu may mắn để có bàn thắng. Trong khi đó, Man City tỏ ra thiếu đẳng cấp tương xứng với một trận bán kết Champions League, và phần nhiều dựa vào tài năng của thủ thành Joe Hart mới bảo toàn được mành lưới. 
+
+choi [xoc dia](http://u99bet.net/xoc-dia-online-choi-game-xoc-dia-truc-tuyen-hay-nhat/)
+
+So với sự kỳ vọng của người xem, trận bán kết lượt đi Champions League giữa Man City và Real có chất lượng thấp hơn nhiều. Phần vì việc thiếu Ronaldo, phần khác do tính chất quyết định khiến hai đội đều chơi thận trọng. Trong hiệp đầu Real chỉ có một cú sút, còn Man City có hai. Ba pha dứt điểm này đều không đi trúng đích. Do lo ngại về nguy cơ để lọt lưới, hai đội chủ yếu tranh bóng ở giữa sân chứ không chịu mạo hiểm dâng cao tấn công.
+
+Việc thiếu Ronaldo có thể là một bằng chứng cho thấy Real cần cầu thủ này như thế nào. Không có đồng đội mang áo số bảy trên sân, bộ ba Benzema, Vazquez, Bale tỏ ra thiếu sắc bén trước hàng thủ vững chắc của Man City. Thế trận của Real chỉ được cải thiện phần nào trong hiệp hai, khi HLV Zidane cho phép các học trò chơi mạo hiểm hơn. Tuy nhiên, số cơ hội ít ỏi tạo ra cuối trận không đủ để trấn an CĐV. [ti le euro 2016](http://u99bet.net/keo-bong-da/)
+
+Trong khi Real dù ít dù nhiều cũng thể hiện được lối chơi tấn công sở trường, Man City hầu như không có tình huống gây nguy hiểm cho khung thành thủ môn Navas. Đội chủ nhà có thời điểm kiểm soát bóng tốt hơn nhưng tỏ ra quá thận trọng trong khâu tấn công. Phần lớn những pha lên bóng của Man City dừng ở ngoài vòng cấm, hoặc tạt vào trong nhưng không có cầu thủ dứt điểm. Lý do dẫn tới tình trạng này là tiền vệ David Silva phải rời sân quá sớm do chấn thương, còn Yaya Toure không thể thi đấu ngay từ đầu do bị đau. Một mình tiền vệ tấn công Kevin De Bruyne tỏ ra quá đơn độc ở tuyến giữa, do đó Aguero không được cung cấp bóng thường xuyên.
+Trước một đối thủ chơi quá thận trọng và thiếu những quân bài tốt nhất, Real có thể phải nuối tiếc vì dâng lên tấn công khá muộn. Từ giữa hiệp hai, khung thành thủ môn Joe Hart liên tục chao đảo trước những đợt oanh kích của đội khách. Nếu không có may mắn và Hart, Man Cirty có thể đã để lọt lưới tới hai bàn. Tình huống gây nuối tiếc nhất cho CĐV Real là pha vô lê trống trải từ cự ly chỉ ba mét của trung vệ Pepe ở phút 83: bóng đi vào ngực thủ môn rồi bật ra.
+
+May mắn thoát hiểm, Man City phải chờ đến phút cuối mới có được một tình huống gây sóng gió cho khung thành đối phương. Lần này De Bruyne tung cú sút phạt xoáy buộc Navas phải tung người đẩy bóng chịu phạt góc. Trước đó, chính De Bruyne cũng đột phá buộc Carvajal phải kéo ngã ngay gần vòng cấm.
+
+Hòa 0-0 trong trận lượt đi, hai đội còn rất nhiều việc phải làm để quyết định tấm vé dự chung kết. Trong trận lượt về giữa tuần sau, Real cần thắng để đi tiếp, trong khi hy vọng tối thiểu của Man City là cầm hòa có bàn thắng.
+thông tin chi tiết về keo bong da hom nay
